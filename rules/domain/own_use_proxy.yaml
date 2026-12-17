@@ -13,3 +13,5 @@ payload:
   - 'cdn.jsdelivr.net'
   - 'prod-rel-ffc-ccm.oobesaas.adobe.com'
   - '+.aminos.lol'
+  - 'testingcf.jsdelivr.net'
+  - 'cdn.jsdelivr.net'
